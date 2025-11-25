@@ -1,0 +1,3 @@
+Wireframe: boceto.
+Prototipo: versión interactiva.
+Usabilidad: facilidad de uso.
